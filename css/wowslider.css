@@ -1,0 +1,275 @@
+/* WowSlider CSS for LeoAnime */
+
+#wowslider-container {
+    position: relative;
+    max-width: 100%;
+    margin: 0 auto;
+    background: #000;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.ws_images {
+    position: relative;
+    overflow: hidden;
+}
+
+.ws_images ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    width: 400%; /* 4 images */
+    animation: slideShow 12s infinite;
+}
+
+.ws_images li {
+    float: left;
+    width: 25%; /* 100% / 4 images */
+    position: relative;
+}
+
+.ws_images img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+@keyframes slideShow {
+    0% { transform: translateX(0); }
+    20% { transform: translateX(0); }
+    25% { transform: translateX(-25%); }
+    45% { transform: translateX(-25%); }
+    50% { transform: translateX(-50%); }
+    70% { transform: translateX(-50%); }
+    75% { transform: translateX(-75%); }
+    95% { transform: translateX(-75%); }
+    100% { transform: translateX(0); }
+}
+
+.ws_bullets {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+.ws_bullets div {
+    display: flex;
+    gap: 10px;
+}
+
+.ws_bullets a {
+    display: block;
+    width: 12px;
+    height: 12px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.ws_bullets a:hover,
+.ws_bullets a.active {
+    background: #6c5ce7;
+    transform: scale(1.2);
+}
+
+.ws_bullets a span {
+    position: absolute;
+    left: -9999px;
+    opacity: 0;
+}
+
+.ws_bullets a span img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Hover effects */
+#wowslider-container:hover .ws_images ul {
+    animation-play-state: paused;
+}
+
+/* Navigation arrows (optional) */
+.ws_next,
+.ws_prev {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ws_next:hover,
+.ws_prev:hover {
+    background: rgba(108, 92, 231, 0.8);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.ws_prev {
+    left: 20px;
+}
+
+.ws_next {
+    right: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .ws_images img {
+        height: 250px;
+    }
+    
+    .ws_next,
+    .ws_prev {
+        width: 40px;
+        height: 40px;
+        font-size: 14px;
+    }
+    
+    .ws_prev {
+        left: 10px;
+    }
+    
+    .ws_next {
+        right: 10px;
+    }
+    
+    .ws_bullets {
+        bottom: 10px;
+    }
+    
+    .ws_bullets a {
+        width: 10px;
+        height: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .ws_images img {
+        height: 200px;
+    }
+    
+    .ws_bullets div {
+        gap: 8px;
+    }
+    
+    .ws_bullets a {
+        width: 8px;
+        height: 8px;
+    }
+}
+
+/* Loading state */
+.ws_images.loading {
+    background: linear-gradient(90deg, #151738 25%, #1e1e2e 50%, #151738 75%);
+    background-size: 200% 100%;
+    animation: loading 2s infinite;
+}
+
+@keyframes loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* Fade transition effect */
+.ws_images.fade ul {
+    animation: fadeSlideShow 12s infinite;
+}
+
+@keyframes fadeSlideShow {
+    0%, 20% { opacity: 1; transform: translateX(0); }
+    25%, 45% { opacity: 0; transform: translateX(-25%); }
+    50%, 70% { opacity: 1; transform: translateX(-50%); }
+    75%, 95% { opacity: 0; transform: translateX(-75%); }
+    100% { opacity: 1; transform: translateX(0); }
+}
+
+/* Title overlay */
+.ws_images li::after {
+    content: attr(data-title);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    color: white;
+    padding: 40px 20px 20px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.ws_images li:hover::after {
+    opacity: 1;
+}
+
+/* Accessibility improvements */
+.ws_bullets a:focus {
+    outline: 2px solid #6c5ce7;
+    outline-offset: 2px;
+}
+
+.ws_next:focus,
+.ws_prev:focus {
+    outline: 2px solid #6c5ce7;
+    outline-offset: 2px;
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+    .ws_bullets a {
+        background: rgba(255, 255, 255, 0.8);
+        border: 2px solid #000;
+    }
+    
+    .ws_bullets a:hover,
+    .ws_bullets a.active {
+        background: #fff;
+        color: #000;
+    }
+    
+    .ws_next,
+    .ws_prev {
+        background: rgba(255, 255, 255, 0.9);
+        color: #000;
+        border: 2px solid #000;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .ws_images ul {
+        animation: none;
+    }
+    
+    .ws_bullets a {
+        transition: none;
+    }
+    
+    .ws_next,
+    .ws_prev {
+        transition: none;
+    }
+}

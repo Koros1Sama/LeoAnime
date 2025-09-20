@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeoAnime - Anime List</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-play-circle"></i> LeoAnime
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                <i class="fas fa-home"></i> Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="anime-list.html">
+                                <i class="fas fa-list"></i> Anime List
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="watch.html">
+                                <i class="fas fa-play"></i> Watch
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">
+                                <i class="fas fa-info-circle"></i> About Us
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">
+                                <i class="fas fa-envelope"></i> Contact
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="account.html">
+                                <i class="fas fa-user"></i> Account
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1><i class="fas fa-list"></i> Anime List</h1>
+                <p>Discover your next favorite anime series</p>
+            </div>
+        </section>
+
+        <section class="filters-section">
+            <div class="container">
+                <div class="filters">
+                    <div class="filter-group">
+                        <label for="genre-filter">Genre:</label>
+                        <select id="genre-filter" class="form-select">
+                            <option value="">All Genres</option>
+                            <option value="action">Action</option>
+                            <option value="romance">Romance</option>
+                            <option value="comedy">Comedy</option>
+                            <option value="fantasy">Fantasy</option>
+                            <option value="drama">Drama</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="year-filter">Year:</label>
+                        <select id="year-filter" class="form-select">
+                            <option value="">All Years</option>
+                            <option value="2024">2024</option>
+                            <option value="2023">2023</option>
+                            <option value="2022">2022</option>
+                            <option value="2021">2021</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="status-filter">Status:</label>
+                        <select id="status-filter" class="form-select">
+                            <option value="">All Status</option>
+                            <option value="ongoing">Ongoing</option>
+                            <option value="completed">Completed</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="anime-grid-section">
+            <div class="container">
+                <div class="anime-grid">
+                    <article class="anime-card">
+                        <div class="anime-poster">
+                            <img src="../images/jujutsu_kaisen.jpg" alt="Jujutsu Kaisen">
+                            <div class="anime-overlay">
+                                <a href="watch.html" class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Jujutsu Kaisen</h3>
+                            <p class="genre">Action, Supernatural</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>9.2</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="anime-card">
+                        <div class="anime-poster">
+                            <img src="../images/suzume.jpeg" alt="Suzume">
+                            <div class="anime-overlay">
+                                <a href="watch.html" class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Suzume</h3>
+                            <p class="genre">Drama, Fantasy</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>8.8</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="anime-card">
+                        <div class="anime-poster">
+                            <img src="../images/anime_collage.jpg" alt="Attack on Titan">
+                            <div class="anime-overlay">
+                                <a href="watch.html" class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Attack on Titan</h3>
+                            <p class="genre">Action, Drama</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>9.5</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="anime-card">
+                        <div class="anime-poster">
+                            <img src="../images/anime_movie_set.jpg" alt="Demon Slayer">
+                            <div class="anime-overlay">
+                                <a href="watch.html" class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Demon Slayer</h3>
+                            <p class="genre">Action, Historical</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>9.0</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="anime-card">
+                        <div class="anime-poster">
+                            <img src="../images/anime_collage_2.jpg" alt="One Piece">
+                            <div class="anime-overlay">
+                                <a href="watch.html" class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="anime-info">
+                            <h3>One Piece</h3>
+                            <p class="genre">Adventure, Comedy</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>9.3</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="anime-card">
+                        <div class="anime-poster">
+                            <img src="../images/jujutsu_kaisen.jpg" alt="Naruto">
+                            <div class="anime-overlay">
+                                <a href="watch.html" class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Naruto</h3>
+                            <p class="genre">Action, Adventure</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>8.7</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="pagination-section">
+                    <nav aria-label="Anime list pagination">
+                        <ul class="pagination justify-content-center">
+                            <li class="page-item disabled">
+                                <a class="page-link" href="#" tabindex="-1">
+                                    <i class="fas fa-chevron-left"></i>
+                                </a>
+                            </li>
+                            <li class="page-item active">
+                                <a class="page-link" href="#">1</a>
+                            </li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">2</a>
+                            </li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">3</a>
+                            </li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">
+                                    <i class="fas fa-chevron-right"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-play-circle"></i> LeoAnime</h4>
+                    <p>Your ultimate destination for anime streaming</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="anime-list.html">Anime List</a></li>
+                        <li><a href="watch.html">Watch</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LeoAnime. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
